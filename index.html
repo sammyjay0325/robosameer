@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Watch a hilarious robot bust moves on the dance floor with funky beats!">
+  <title>🤖 Robo Boogie – The Dancing Robot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Disco ball -->
+  <div class="disco-ball" id="discoBall">
+    <div class="disco-shine"></div>
+    <div class="disco-shine s2"></div>
+    <div class="disco-shine s3"></div>
+    <div class="disco-shine s4"></div>
+    <div class="disco-string"></div>
+  </div>
+
+  <!-- Light rays -->
+  <div class="light-rays" id="lightRays">
+    <div class="ray r1"></div>
+    <div class="ray r2"></div>
+    <div class="ray r3"></div>
+    <div class="ray r4"></div>
+    <div class="ray r5"></div>
+  </div>
+
+  <!-- Floor sparkles -->
+  <div class="sparkles" id="sparkles"></div>
+
+  <!-- Main content -->
+  <header>
+    <h1 class="title">
+      <span class="emoji">🤖</span>
+      <span class="title-text">ROBO BOOGIE</span>
+      <span class="emoji">🕺</span>
+    </h1>
+    <p class="subtitle">The world's grooviest robot demands your attention</p>
+  </header>
+
+  <main>
+    <!-- Robot Container -->
+    <div class="stage">
+      <div class="dance-floor">
+        <div class="floor-tile" id="ft1"></div>
+        <div class="floor-tile" id="ft2"></div>
+        <div class="floor-tile" id="ft3"></div>
+        <div class="floor-tile" id="ft4"></div>
+        <div class="floor-tile" id="ft5"></div>
+        <div class="floor-tile" id="ft6"></div>
+        <div class="floor-tile" id="ft7"></div>
+        <div class="floor-tile" id="ft8"></div>
+        <div class="floor-tile" id="ft9"></div>
+      </div>
+
+      <div class="robot" id="robot">
+        <!-- Antenna -->
+        <div class="antenna">
+          <div class="antenna-tip"></div>
+          <div class="antenna-stick"></div>
+        </div>
+        <!-- Head -->
+        <div class="head">
+          <div class="eye left-eye" id="leftEye">
+            <div class="pupil"></div>
+          </div>
+          <div class="eye right-eye" id="rightEye">
+            <div class="pupil"></div>
+          </div>
+          <div class="mouth" id="mouth"></div>
+          <div class="cheek left-cheek"></div>
+          <div class="cheek right-cheek"></div>
+        </div>
+        <!-- Neck -->
+        <div class="neck"></div>
+        <!-- Body -->
+        <div class="body">
+          <div class="chest-light" id="chestLight"></div>
+          <div class="body-panel p1"></div>
+          <div class="body-panel p2"></div>
+          <div class="belly-button">⚡</div>
+        </div>
+        <!-- Arms -->
+        <div class="arm left-arm" id="leftArm">
+          <div class="forearm">
+            <div class="hand">✋</div>
+          </div>
+        </div>
+        <div class="arm right-arm" id="rightArm">
+          <div class="forearm">
+            <div class="hand">🤚</div>
+          </div>
+        </div>
+        <!-- Legs -->
+        <div class="leg left-leg" id="leftLeg">
+          <div class="shin">
+            <div class="foot"></div>
+          </div>
+        </div>
+        <div class="leg right-leg" id="rightLeg">
+          <div class="shin">
+            <div class="foot"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shadow -->
+      <div class="robot-shadow" id="robotShadow"></div>
+    </div>
+
+    <!-- Speech Bubble -->
+    <div class="speech-bubble" id="speechBubble">
+      <span id="speechText">Click "DROP THE BEAT" to see me groove! 🎵</span>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button class="btn btn-play" id="btnPlay" onclick="toggleMusic()">
+        <span class="btn-icon" id="playIcon">▶</span>
+        <span class="btn-label" id="playLabel">DROP THE BEAT</span>
+      </button>
+
+      <div class="dance-moves">
+        <button class="btn btn-move active" id="btnDisco" onclick="setDance('disco')">🪩 Disco</button>
+        <button class="btn btn-move" id="btnRobot" onclick="setDance('robot')">🤖 Robot</button>
+        <button class="btn btn-move" id="btnFloss" onclick="setDance('floss')">💃 Floss</button>
+        <button class="btn btn-move" id="btnCrazy" onclick="setDance('crazy')">🤪 Crazy</button>
+      </div>
+
+      <div class="speed-control">
+        <label for="speedSlider">TEMPO</label>
+        <input type="range" id="speedSlider" min="60" max="200" value="120" oninput="setTempo(this.value)">
+        <span id="bpmDisplay">120 BPM</span>
+      </div>
+
+      <button class="btn btn-sound" id="btnSound" onclick="toggleSoundFX()">
+        <span id="soundIcon">🔊</span>
+        <span>Sound FX</span>
+      </button>
+    </div>
+
+    <!-- Fun Quotes -->
+    <div class="quote-bar" id="quoteBar">
+      <span id="quoteText">"I was programmed to boogie, not to compute spreadsheets." — Robo</span>
+    </div>
+  </main>
+
+  <footer>
+    <p>Robo Boogie™ — No robots were harmed in the making of this website 🤖💜</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
